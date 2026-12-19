@@ -1,0 +1,67 @@
+{
+ "data": "MNIST, 60,000 training images (pixels / 255)",
+ "optimizer": "Adam, learning rate 0.001, batches of 128",
+ "loss": "binary cross-entropy between the output and the clean image",
+ "corruption": "denoising model only: Gaussian noise std 0.4 (clipped to [0, 1]) on every image; on half of them a zeroed square of 6-12 px",
+ "models": {
+  "ae2": {
+   "encoder": [
+    784,
+    256,
+    64,
+    2
+   ],
+   "decoder": [
+    2,
+    64,
+    256,
+    784
+   ],
+   "epochs": 20,
+   "denoising": false,
+   "seconds_cpu": 45,
+   "params": 435858,
+   "train_bce": 0.1724,
+   "test_bce_clean_input": 0.1749,
+   "test_bce_corrupted_input": 0.3029
+  },
+  "ae32": {
+   "encoder": [
+    784,
+    256,
+    32
+   ],
+   "decoder": [
+    32,
+    256,
+    784
+   ],
+   "epochs": 15,
+   "denoising": false,
+   "seconds_cpu": 22,
+   "params": 419120,
+   "train_bce": 0.0783,
+   "test_bce_clean_input": 0.0779,
+   "test_bce_corrupted_input": 0.3082
+  },
+  "dae32": {
+   "encoder": [
+    784,
+    256,
+    32
+   ],
+   "decoder": [
+    32,
+    256,
+    784
+   ],
+   "epochs": 15,
+   "denoising": true,
+   "seconds_cpu": 32,
+   "params": 419120,
+   "train_bce": 0.1119,
+   "test_bce_clean_input": 0.1021,
+   "test_bce_corrupted_input": 0.1111
+  }
+ }
+}

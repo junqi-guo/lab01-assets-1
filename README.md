@@ -1,0 +1,24 @@
+# lab01-assets-1
+
+Models and data for the browser demos of the Hands-on AI & STEM Teaching Studio, Lab 01 (https://junqi-guo.github.io/labs/ml-dl-foundations/). The demo pages load these files from this site.
+
+Each folder keeps the path of the demo that uses it. Files are unchanged copies of the sources below, or were trained by the Studio with the scripts named. Licences are those of the sources.
+
+| Folder | What | Used in | Source | Licence |
+|---|---|---|---|---|
+| `sketch-rnn/models/` | Sketch-RNN models (28 Quick, Draw! classes) | E7.5 (linked demo) | magenta/magenta-demos sketch-rnn-js; weights from storage.googleapis.com/quickdraw-models/sketchRNN/models/ | Apache-2.0 (magenta-demos); trained on Quick, Draw! (CC BY 4.0) |
+| `distill-memorization/save/` | Distill autocomplete GRU checkpoint | E7.3 (linked demo) | distillpub/post--memorization-in-rnns (public/save) | MIT (code and model files); article CC BY 4.0 |
+| `tfjs-examples/jena-weather/data/` | Jena climate record 2009-2016 (CSV) | E7.6 | Max Planck Institute for Biogeochemistry, Jena; copy published by the TensorFlow.js team | CC BY 4.0 (Max Planck Institute for Biogeochemistry, https://www.bgc-jena.mpg.de/wetter/weather_data.html) |
+| `tfjs-examples/sentiment/models/` | IMDB sentiment models (1D CNN and LSTM) | E6.14, E7.6 | tfjs-models storage (sentiment_cnn_v1, sentiment_lstm_v1), TensorFlow.js team | Apache-2.0 (models, TensorFlow.js team); trained on IMDB reviews (Maas et al. 2011; no licence stated, citation requested; reviews not included here) |
+| `tfjs-examples/webcam-transfer-learning/models/` | MobileNet v1 0.25 (224) | E6.13 | tfjs-models storage (mobilenet_v1_0.25_224), TensorFlow.js team | Apache-2.0 |
+| `studio-2d/models/autoenc/` | Studio autoencoders (2- and 32-number codes, denoising) + MNIST samples | E7.7, E7.8 | trained by the Studio: demo-builds/make_autoenc_models.py; MNIST (LeCun and Cortes) | MIT (weights); MNIST CC BY-SA 3.0 |
+| `studio-2d/models/birnn/` | Studio fill-the-blank networks (left, right, both) | E7.5 | trained by the Studio: demo-builds/make_birnn_models.py on The Time Machine | MIT (weights); text public domain |
+| `studio-2d/data/` | Text corpora: The Time Machine, Jules Verne excerpt | E7.1, E7.3, E7.5 | d2l-en (timemachine.txt); tfjs-examples lstm-text-generation (t1.verne.txt) | public domain |
+| `studio-2d/fashion/` | Fashion-MNIST subset for the CNN arena (12,000 train + 2,000 test) | E6.1-E6.12 (CNN arena) | Fashion-MNIST, Zalando Research (first 12,000 training / 2,000 test pictures, raw bytes): demo-builds/cnnarena_torch.py data | MIT (Fashion-MNIST, Copyright (c) 2017 Zalando SE) |
+| `tensorspace/lenet/model/` | Studio LeNet for the TensorSpace 3D page + 200 MNIST test digits | E6.2 | TensorSpace LeNet topology; weights trained by the Studio: demo-builds/make_lenet3d_model.py; MNIST (LeCun and Cortes) | Apache-2.0 (topology file, TensorSpace); MIT (weights); MNIST CC BY-SA 3.0 |
+| `tensorspace/resnet50/model/` | ResNet-50 (Keras ImageNet weights, TensorSpace conversion) | E6.7, E6.1 (compare.html), E6.12 (gradcam.html) | tensorspace-team/tensorspace examples/resnet50/resnet50Model (Keras Applications weights) | Apache-2.0 (TensorSpace conversion); weights MIT (ported by Keras from those released by Kaiming He, per the Keras 2.2.4 applications docs) |
+| `tensorspace/inceptionv3/model/` | Inception v3 (Keras ImageNet weights, TensorSpace conversion) | E6.6, E6.1 (compare.html) | tensorspace-team/tensorspace examples/inceptionv3/inceptionModel (Keras Applications weights) | Apache-2.0 (TensorSpace conversion); weights Apache-2.0 (per the Keras 2.2.4 applications docs) |
+| `tensorspace/mobilenetv1/model/` | MobileNet v1 1.0 224 (Keras ImageNet weights, TensorSpace conversion) | E6.9, E6.1 (compare.html), E6.12 (gradcam.html) | tensorspace-team/tensorspace examples/mobilenetv1/mobilenetv1 (Keras Applications weights) | Apache-2.0 (TensorSpace conversion); weights Apache-2.0 (per the Keras 2.2.4 applications docs) |
+| `tensorspace/training-lenet/data/` | MNIST sprite (65,000 digits) for TensorSpace's Training LeNet page | E6.2 (linked demo) | tensorspace-team/tensorspace examples/trainingLeNet/data (sprite of the TensorFlow.js examples) | MNIST CC BY-SA 3.0 (LeCun and Cortes); example files Apache-2.0 |
+| `tensorspace/alexnet/model/` | AlexNet (TensorFlow graph, ImageNet) for TensorSpace's 3D view | E6.3 | tensorspace-team/tensorspace examples/alexnet/alexnet (source of weights not stated; matches BVLC Caffe AlexNet) | Apache-2.0 (TensorSpace); BVLC AlexNet weights released for unrestricted use (provenance of TensorSpace's copy not confirmed) |
+| `netron/onnx/` | The CNN arena's ten networks, trained, as ONNX files for Netron | E6.5, E6.8 and the other M6 pages (Netron links) | Hands-on AI & STEM Teaching Studio, demo-builds/export_cnnarena_onnx.py (Fashion-MNIST 60,000 pictures, 5 epochs) | MIT (studio); trained on Fashion-MNIST (MIT, Zalando Research) |

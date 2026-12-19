@@ -1,0 +1,60 @@
+{
+ "text": "The Time Machine (D2L copy), letters only, lower case",
+ "chars": " abcdefghijklmnopqrstuvwxyz",
+ "train_chars": 156086,
+ "heldout_chars": 17342,
+ "window": 32,
+ "mask_rate": 0.15,
+ "optimizer": "Adam lr 0.005, gradient norm clipped at 1, batches of 64 windows",
+ "checkpoints": {
+  "275": 17600,
+  "2750": 176000,
+  "12000": 768000
+ },
+ "models": {
+  "left": {
+   "hidden": 64,
+   "direction": "left",
+   "params": 19803,
+   "heldout_accuracy": {
+    "275": 0.3362,
+    "2750": 0.4258,
+    "12000": 0.442
+   },
+   "seconds_cpu": 195
+  },
+  "wide": {
+   "hidden": 96,
+   "direction": "left",
+   "params": 38907,
+   "heldout_accuracy": {
+    "275": 0.3493,
+    "2750": 0.4485,
+    "12000": 0.4637
+   },
+   "seconds_cpu": 231
+  },
+  "right": {
+   "hidden": 64,
+   "direction": "right",
+   "params": 19803,
+   "heldout_accuracy": {
+    "275": 0.3379,
+    "2750": 0.443,
+    "12000": 0.4637
+   },
+   "seconds_cpu": 126
+  },
+  "both": {
+   "hidden": 64,
+   "direction": "both",
+   "params": 39579,
+   "heldout_accuracy": {
+    "275": 0.4781,
+    "2750": 0.6311,
+    "12000": 0.6703
+   },
+   "seconds_cpu": 227
+  }
+ }
+}
